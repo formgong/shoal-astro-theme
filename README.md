@@ -67,6 +67,11 @@ The photographs in `public/img/` are from [Unsplash](https://unsplash.com) and a
 - `blog-inspection.webp`: [Sasun Bughdaryan](https://unsplash.com/photos/magnifying-glass-over-a-wooden-house-model-HvmqfefQwYw)
 - `blog-market.webp`: [engin akyurt](https://unsplash.com/photos/a-pile-of-red-apples-sitting-on-top-of-each-other-yiHeWtjXuas)
 
+
+## More free form tools
+
+- Build a form field by field and copy plain HTML: https://formgong.com/en/tools/html-form-generator/
+
 ## License
 
 The code is MIT. Use it for your own site or for clients. The photos are under the Unsplash License (see above). The "Theme Shoal by Formgong" credit in the footer is optional.
